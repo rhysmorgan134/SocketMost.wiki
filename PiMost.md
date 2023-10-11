@@ -6,7 +6,7 @@ The PiMost has various headers available on the board
 
 * Green Circle - This enables/disables the timer. With the jumper in place the PiMost won't cut power to the pi, without the jumper in place, 30 seconds after no MOST activity the board will cut power, when running with the shutdown, it is important to have a solid and capable 5v supply otherwise you may get shutdowns as soon as the MOST signal is lost.
 
-* Yellow Circle - Auxillary power, this can support running a touchscreen/fan etc. Max 1A power.
+* Yellow Circle - Auxillary power, this can support running a touchscreen/fan etc. Max 1A power - DO NOT PUT A JUMPER ON THIS HEADER.
 
 * Red Circle - Canbus 120ohm terminator, with this jumper in place the 120ohm resistor on the canbus is active.
 
