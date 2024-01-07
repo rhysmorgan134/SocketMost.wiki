@@ -4,7 +4,7 @@ The PiMost has various headers available on the board
 
 <img width="670" alt="Screenshot 2023-11-28 at 21 24 54" src="https://github.com/rhysmorgan134/SocketMost/assets/36861722/2b071b74-95f8-41d1-ba34-5d4ba28df209">
 
-
+# DO NOT CONNECT MORE THAN 1 5V SOURCE AT ANY TIME
 
 * Green Circle - This enables/disables the timer. With the jumper in place the PiMost won't cut power to the pi, without the jumper in place, 30 seconds after no MOST activity the board will cut power, when running with the shutdown, it is important to have a solid and capable 5v supply otherwise you may get shutdowns as soon as the MOST signal is lost.
 
